@@ -1,0 +1,125 @@
+{
+    "companies":[
+        {
+            "id":1,
+            "name":"Google",
+            "location":"California, USA",
+            "industry":"Technology"
+        },
+        {
+            "id":2,
+            "name":"Microsoft",
+            "location":"California, USA",
+            "industry":"Software"
+        },
+        {
+            "id":3,
+            "name":"Amazon",
+            "location":"Seattle, USA",
+            "industry":"E-Commerce"
+        },
+        {
+            "id":4,
+            "name":"Netflix",
+            "location":"California, USA",
+            "industry":"Entertainment"
+        },
+        {
+            "id":5,
+            "name":"Infosys",
+            "location":"Benguluru, India",
+            "industry":"IT Services"
+        },
+        {
+            "id":6,
+            "name":"TCS",
+            "location":"Mumbai, India",
+            "industry":"IT Services"
+        },
+        {
+            "id":7,
+            "name":"Wipro",
+            "location":"Benguluru, India",
+            "industry":"IT Services"
+        },
+        {
+            "id":8,
+            "name":"Meta",
+            "location":"California, USA",
+            "industry":"Social Media"
+        },
+        {
+            "id":9,
+            "name":"Adobe",
+            "location":"California, USA",
+            "industry":"Software"
+        },
+        {
+            "id":10,
+            "name":"IBM",
+            "location":"New York, USA",
+            "industry":"Cloud Computing"
+        },
+        {
+            "id":11,
+            "name":"Salesforce",
+            "location":"California, USA",
+            "industry":"CRM"
+        },
+        {
+            "id":12,
+            "name":"Accenture",
+            "location":"Dublin, Ireland",
+            "industry":"Consulting"
+        },
+        {
+            "id":13,
+            "name":"Deloitte",
+            "location":"London, UK",
+            "industry":"Consulting"
+        },
+        {
+            "id":14,
+            "name":"Samsung",
+            "location":"Seoul, South Korea",
+            "industry":"Electronics"
+        },
+        {
+            "id":15,
+            "name":"Tesla",
+            "location":"Texas, USA",
+            "industry":"Automotive"
+        },
+        {
+            "id":16,
+            "name":"Intel",
+            "location":"California, USA",
+            "industry":"Semiconductors"
+        },
+        {
+            "id":17,
+            "name":"Capgemini",
+            "location":"Paris, France",
+            "industry":"IT Services"
+        },
+        {
+            "id":18,
+            "name":"Oracle",
+            "location":"Texas, USA",
+            "industry":"Database Technology"
+        },
+        {
+            "id":19,
+            "name":"Spotify",
+            "location":"Stockholm, Sweden",
+            "industry":"Music Streaming"
+        },
+        {
+            "id":20,
+            "name":"Flipkart",
+            "location":"Benguluru, India",
+            "industry":"E-Commerce"
+        }
+        
+    ]
+}
