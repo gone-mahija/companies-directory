@@ -16,6 +16,7 @@ const useCompanies = () => {
                 setError(null);
             } catch (err) {
                 setError("Failed to load companies");
+                setLoading(false);
             }
         };
         load();
